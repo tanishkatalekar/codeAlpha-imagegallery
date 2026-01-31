@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Responsive Image Gallery</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <h1>Image Gallery</h1>
+
+  <!-- Filter Buttons -->
+  <div class="filter-buttons">
+    <button data-filter="all" class="active">All</button>
+    <button data-filter="nature">Nature</button>
+    <button data-filter="city">City</button>
+    <button data-filter="animals">Animals</button>
+    <button data-filter="flowers">Flowers</button>
+  </div>
+
+  <!-- Gallery -->
+  <div class="gallery">
+    <div class="gallery-item" data-category="nature">
+      <img src="images/istockphoto.jpg" alt="Nature 1">
+    </div>
+    <div class="gallery-item" data-category="nature">
+      <img src="images/sun-sets.webp" alt="Nature 2">
+    </div>
+    
+    <div class="gallery-item" data-category="city">
+      <img src="images/stock-photo.jpg" alt="City 1">
+    </div>
+    <div class="gallery-item" data-category="city">
+      <img src="images/pexels-galerieb.jpg" alt="City 2">
+    </div>
+    
+    <div class="gallery-item" data-category="animals">
+      <img src="images/pngtree.jpg" alt="Animal 1">
+    </div>
+     <div class="gallery-item" data-category="animals">
+      <img src="images/photo.jpg" alt="Animal 2">
+    </div>
+
+     <div class="gallery-item" data-category="flowers">
+      <img src="images/pexels.jpg" alt="flowers 1">
+    </div>
+     <div class="gallery-item" data-category="flowers">
+      <img src="images/photo2.jpg" alt="flowers 2">
+    </div>
+    <!-- Add more items -->
+  </div>
+
+  <!-- Lightbox -->
+  <div id="lightbox" class="lightbox">
+    <span class="close">&times;</span>
+    <img class="lightbox-img" src="" alt="">
+    <div class="navigation">
+      <span class="prev">&#10094;</span>
+      <span class="next">&#10095;</span>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
